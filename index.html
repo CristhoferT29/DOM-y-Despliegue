@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Manipulación Dinámica del DOM y Despliegue</title>
+</head>
+<main>
+    <section class="form-container">
+        <h2 id="titulo-form">Registrar Nuevo Producto</h2>
+        <form id="form-crud" class="form" data-id="" autocomplete="off">
+            <label for="url">URL Imagen:</label>
+            <input type="text" placeholder="https://dominio.com/producto.png" name="url" id="url" required>
+            <label for="titulo">Titulo:</label>
+            <input type="text" placeholder="Nombre del producto..." name="titulo" id="titulo" required>
+            <label for="descripcion">Descripción:</label>
+            <input type="text" placeholder="Descripción del producto..." name="descripcion" id="descripcion" required>
+            <label for="valor">Valor:</label>
+            <input type="number" min="1" placeholder="Precio en COP" name="valor" id="valor" required>
+            <label for="cupon">Cupón:</label>
+            <input type="text" placeholder="Ingresa tu código de descuento" name="cupon" id="cupon">
+            <button type="submit" id="btn-create">Crear Producto</button>
+        </form>
+    </section>
+    <section id="products">
+        <h2>Lista de productos</h2>
+        <div id="layout" class="products-layout">
+        </div>
+    </section>
+</main>
+
+<body>
+    <script src="app.js"></script>
+</body>
+
+</html>
